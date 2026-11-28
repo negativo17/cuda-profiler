@@ -5,7 +5,7 @@
 
 Name:           cuda-profiler
 Epoch:          1
-Version:        13.4.49
+Version:        13.5.25
 Release:        1%{?dist}
 Summary:        CUDA Profiler API
 License:        CUDA Toolkit
@@ -37,6 +37,9 @@ cp -f include/* %{buildroot}%{_includedir}/
 %{_includedir}/*
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.25-1
+- Update to 13.5.25.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.4.49-1
 - Update to 13.4.49.
 
